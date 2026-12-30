@@ -20,7 +20,7 @@ Antigravity already spoils us with a read-only file viewer, web browser, markdow
 Make sure you have **Node.js ≥ 18**, then run:
 
 ```bash
-npx github:nileshsolanki/agy-editor
+npx --yes github:nileshsolanki/agy-editor
 ```
 
 Then:
@@ -33,7 +33,7 @@ Then:
 git clone https://github.com/nileshsolanki/agy-editor.git ~/.gemini/config/plugins/mcp-file-browser
 ```
 
-To update later, just run `npx github:nileshsolanki/agy-editor` again (or `git -C ~/.gemini/config/plugins/mcp-file-browser pull`).
+To update later, just run `npx --yes github:nileshsolanki/agy-editor` again (or `git -C ~/.gemini/config/plugins/mcp-file-browser pull`).
 
 ---
 
