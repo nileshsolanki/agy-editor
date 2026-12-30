@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="assets/logo.svg" alt="agy-editor icon" width="56" height="56" align="left" />
+  <img src="assets/logo.svg" alt="agy-editor icon" width="40" height="40" align="left" />
   <h1>&nbsp; agy-editor ✏️</h1>
 </p>
 
