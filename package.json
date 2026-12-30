@@ -1,8 +1,12 @@
 {
-  "name": "mcp-file-browser",
+  "name": "agy-editor",
   "version": "1.0.0",
-  "private": true,
+  "description": "Lightweight editable file browser and code editor MCP App plugin for Antigravity",
+  "private": false,
   "type": "module",
+  "bin": {
+    "agy-editor": "./bin/install.mjs"
+  },
   "scripts": {
     "build": "node build.mjs"
   },
