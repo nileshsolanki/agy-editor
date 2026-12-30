@@ -1,5 +1,7 @@
 {
   "name": "mcp-file-browser",
   "description": "MCP App plugin with aux_pane side-panel displaying a collapsible file tree and editable text/code editor",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "mcpConfig": "./mcp_config.json"
 }
