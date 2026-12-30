@@ -1,9 +1,7 @@
-<p align="left">
-  <img src="assets/logo.svg?v=2" alt="agy-editor icon" width="40" height="40" align="left" />
-  <h1>&nbsp; agy-editor ✏️</h1>
-</p>
-
-<br clear="left" />
+<h1>
+  <img src="assets/logo.svg?v=2" alt="agy-editor icon" width="32" height="32" align="absmiddle" />
+  agy-editor ✏️
+</h1>
 
 > **A tiny, snappy file browser & code editor that lives right inside Google Antigravity's side pane.**
 
