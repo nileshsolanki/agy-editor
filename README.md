@@ -1,26 +1,33 @@
-# agy-editor
+<p align="left">
+  <img src="assets/logo.svg" alt="agy-editor icon" width="56" height="56" align="left" />
+  <h1>&nbsp; agy-editor ✏️</h1>
+</p>
 
-**A lightweight, editable file browser and code editor for Google Antigravity's side pane.**
+<br clear="left" />
 
-Antigravity already gives you a read-only file viewer, web browser, markdown preview, terminal, and a host of other features that make it a joy to work in. **agy-editor** fills the one small gap: it's a very lightweight editor right inside the Antigravity side pane so you don't have to leave Antigravity for quick edits like `.env` / `.dev.vars`, config tweaks, or small code changes.
+> **A tiny, snappy file browser & code editor that lives right inside Google Antigravity's side pane.**
+
+Antigravity already spoils us with a read-only file viewer, web browser, markdown preview, terminal, and a whole bunch of other goodies that make us love the app. 🚀
+
+**agy-editor** is a super lightweight editor for those moments when you just want to tweak `.env` / `.dev.vars`, fix a config typo, or edit a few lines of code **without** alt-tabbing out to another IDE. 🛋️✨
 
 ![agy-editor running alongside Antigravity](docs/demo.gif)
 
 ---
 
-## Install
+## ⚡ Quick Install
 
-### Quick Install with `npx` (Recommended)
+### 1-Liner with `npx` (Recommended)
 
-Requires **Node.js ≥ 18**. Run:
+Make sure you have **Node.js ≥ 18**, then run:
 
 ```bash
 npx github:nileshsolanki/agy-editor
 ```
 
 Then:
-1. Restart **Antigravity** (or refresh MCP servers from **MCP Servers** settings).
-2. Click the **`+`** menu in the side pane and select **File Browser**.
+1. Restart **Antigravity** (or hit refresh in **MCP Servers** settings) 🔄
+2. Click **`+`** in the side pane → **File Browser** 🎉
 
 ### Alternative: `git clone`
 
@@ -28,51 +35,51 @@ Then:
 git clone https://github.com/nileshsolanki/agy-editor.git ~/.gemini/config/plugins/mcp-file-browser
 ```
 
-To update later, re-run `npx github:nileshsolanki/agy-editor` (or `git -C ~/.gemini/config/plugins/mcp-file-browser pull`).
+To update later, just run `npx github:nileshsolanki/agy-editor` again (or `git -C ~/.gemini/config/plugins/mcp-file-browser pull`).
 
 ---
 
-## Features
+## ✨ What's Inside
 
-| Feature | Details |
+| Feature | Why It's Nice |
 | --- | --- |
-| **Respects Antigravity Theme** | Automatically adapts to your selected Antigravity light/dark theme and host CSS variables (`--color-background-*`, `--color-text-*`, `--font-sans`, `--font-mono`). |
-| **Right-Hand File Tree** | Lazy-loaded, collapsible workspace tree with Antigravity-style SVG file & folder icons, hidden scrollbars (supports both vertical and horizontal scrolling), and a quick folder path bar/switcher. |
-| **Multi-Tab CodeMirror 6 Editor** | Open multiple files in tabs, each keeping its own undo/redo history (`Cmd/Ctrl+Z`, `Cmd/Ctrl+Shift+Z`), cursor & scroll position, unsaved dot (`●`), and `Cmd/Ctrl+S` save. |
-| **In-File Find & Replace** | Built-in `Cmd/Ctrl+F` search & replace bar styled to match Antigravity. |
-| **Filter & Global Search** | **Files** tab recursively filters filenames (`Filter files...`); **Search** tab runs workspace-wide text search (`Aa` case toggle) and jumps straight to the matching line. |
-| **Wide Syntax Highlighting** | Go, Shell (`bash`/`zsh`/`sh`), TypeScript/TSX, JavaScript/JSX, Python, Rust, C/C++, Java, Kotlin, Swift, Ruby, PHP, Lua, R, PowerShell, SQL, HTML/Vue/Svelte, CSS/SCSS, JSON, YAML, TOML, Dockerfile, `.env`/`.ini`/`.properties`, Markdown, XML/SVG, and Diff. |
-| **Zero Model Context Clutter** | All file-listing, read, write, and search tools are marked `visibility: ["app"]`, keeping them hidden from the agent's context. |
+| 🎨 **Respects Antigravity Theme** | Automatically follows your selected Antigravity light/dark theme and host CSS tokens (`--color-background-*`, `--color-text-*`, `--font-sans`, `--font-mono`). |
+| 🗂️ **Right-Hand File Tree** | Lazy-loaded, collapsible workspace tree with crisp SVG icons, hidden scrollbars (vertical + horizontal scroll!), and a quick folder path switcher. |
+| 📑 **Multi-Tab CodeMirror 6 Editor** | Open multiple files in tabs, each with its own undo/redo history (`Cmd/Ctrl+Z`), cursor & scroll position, unsaved dot (`●`), and `Cmd/Ctrl+S` save. |
+| 🔍 **Sleek In-File Find & Replace** | Built-in `Cmd/Ctrl+F` search & replace bar styled to blend right into Antigravity. |
+| 🧭 **Filter & Global Search** | **Files** tab filters filenames on the fly (`Filter files...`); **Search** tab greps across your workspace (`Aa` case toggle) and jumps straight to the line. |
+| 🌈 **25+ Languages Highlighted** | Go, Shell (`bash`/`zsh`/`sh`), TypeScript/TSX, JavaScript/JSX, Python, Rust, C/C++, Java, Kotlin, Swift, Ruby, PHP, Lua, R, PowerShell, SQL, HTML/Vue/Svelte, CSS/SCSS, JSON, YAML, TOML, Dockerfile, `.env`/`.ini`, Markdown, XML/SVG, and Diff. |
+| 🤫 **Zero Model Context Clutter** | Every file-listing, read, write, and search tool uses `visibility: ["app"]`, so it never bloats your agent's context window. |
 
 ---
 
-## Keyboard Shortcuts
+## ⌨️ Shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| `Cmd/Ctrl + S` | Save active file |
-| `Cmd/Ctrl + F` | Open Find & Replace in active file |
-| `Cmd/Ctrl + Z` | Undo |
-| `Cmd/Ctrl + Shift + Z` | Redo |
-| `Tab` / `Shift + Tab` | Indent / Outdent |
+| `Cmd/Ctrl + S` | 💾 Save active file |
+| `Cmd/Ctrl + F` | 🔍 Find & Replace in active file |
+| `Cmd/Ctrl + Z` | ↩️ Undo |
+| `Cmd/Ctrl + Shift + Z` | ↪️ Redo |
+| `Tab` / `Shift + Tab` | ⇥ Indent / Outdent |
 
 ---
 
-## Building from Source
+## 🛠️ Hacking on It
 
-The repository ships pre-bundled (`dist/server.mjs` and `assets/app.html`) so `npx` / `git clone` users don't need to install dependencies. To modify and rebuild:
+Everything ships pre-bundled (`dist/server.mjs` and `assets/app.html`) so `npx` / `git clone` users don't have to install anything. If you want to customize it:
 
 ```bash
 npm install
 npm run build
 ```
 
-`npm run build` runs `build.mjs` (via `esbuild`) to bundle:
+`npm run build` uses `esbuild` via `build.mjs` to pack:
 - `src/client.ts` + CodeMirror 6 + `@modelcontextprotocol/ext-apps` → `assets/app.html`
 - `src/server.mjs` + `@modelcontextprotocol/sdk` → `dist/server.mjs`
 
 ---
 
-## License
+## 📄 License
 
-MIT
+MIT — go wild! 🎉
